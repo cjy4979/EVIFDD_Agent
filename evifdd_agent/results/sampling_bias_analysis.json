@@ -1,0 +1,61 @@
+{
+  "full_set": {
+    "n_fault_only": 16800,
+    "acc_fault_only": 0.6933,
+    "acc_with_idv0": 0.6656,
+    "per_class_recall": {
+      "IDV1": 0.9825,
+      "IDV2": 0.9738,
+      "IDV3": 0.24,
+      "IDV4": 0.9788,
+      "IDV5": 0.9888,
+      "IDV6": 1.0,
+      "IDV7": 0.9988,
+      "IDV8": 0.6,
+      "IDV9": 0.1713,
+      "IDV10": 0.51,
+      "IDV11": 0.695,
+      "IDV12": 0.7913,
+      "IDV13": 0.24,
+      "IDV14": 0.98,
+      "IDV15": 0.2137,
+      "IDV16": 0.5212,
+      "IDV17": 0.92,
+      "IDV18": 0.8712,
+      "IDV19": 0.8413,
+      "IDV20": 0.6613,
+      "IDV21": 0.38
+    }
+  },
+  "subset_seed42": {
+    "n": 210,
+    "acc": 0.7048,
+    "per_class_recall": {
+      "IDV1": 1.0,
+      "IDV2": 1.0,
+      "IDV3": 0.2,
+      "IDV4": 1.0,
+      "IDV5": 1.0,
+      "IDV6": 1.0,
+      "IDV7": 1.0,
+      "IDV8": 0.7,
+      "IDV9": 0.3,
+      "IDV10": 0.5,
+      "IDV11": 0.8,
+      "IDV12": 0.7,
+      "IDV13": 0.2,
+      "IDV14": 1.0,
+      "IDV15": 0.2,
+      "IDV16": 0.3,
+      "IDV17": 1.0,
+      "IDV18": 0.9,
+      "IDV19": 0.9,
+      "IDV20": 0.5,
+      "IDV21": 0.6
+    }
+  },
+  "delta_subset_minus_full_fault_only": 0.0115,
+  "expected_mean_std": 0.0218,
+  "delta_in_sigma": 0.53,
+  "conclusion": "WITHIN 2\u03c3 \u2014 consistent with random sampling, no systematic bias."
+}

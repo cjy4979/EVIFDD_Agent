@@ -1,0 +1,19 @@
+﻿\begin{table}[htbp]
+\centering
+\caption{Evidence-interface trade-off across deterministic, passive, schema-controlled, and ReAct configurations. Token and latency values are available only for the newly logged exact-table baselines.}
+\label{tab:interface_tradeoff}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llllrrrll}
+\toprule
+Method & Evidence interface & Tool trace & Validator & EFT & URR & Acc. & Tokens & Latency (s) \\
+\midrule
+Template & deterministic structured fields & tool outputs only & not needed & 1.000 & 0.000 & 0.705 & -- & -- \\
+Passive LLM & free-form evidence block & hidden precomputed tools & none & 0.890 & 0.771 & 0.705 & -- & -- \\
+Exact-table LLM & machine-readable JSON evidence table & hidden precomputed tools & none & 1.000 & 0.000 & 0.705 & 1160 & 6.39 \\
+Validator-regeneration & JSON table plus post-hoc EFT checker & hidden precomputed tools & yes & 1.000 & 0.000 & 0.705 & 1180 & 6.28 \\
+ReAct Flash & sequential tool observations & visible LLM-tool trajectory & gated final answer & 0.988 & 0.024 & 0.738 & -- & -- \\
+ReAct Pro & sequential tool observations & visible LLM-tool trajectory & gated final answer & 0.950 & 0.162 & 0.719 & -- & -- \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}

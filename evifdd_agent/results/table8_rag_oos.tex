@@ -1,0 +1,20 @@
+\begin{table}[htbp]
+\centering
+\caption{Top retrieved RAG cases for fault classes not explicitly covered by the 12-case knowledge base. Similarity is TF--IDF cosine similarity using the query \texttt{fault IDV k <fault description>}.}
+\label{tab:rag_oos}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{rlll}
+\toprule
+Fault & Fault description & Top retrieved cases & Relevance note \\
+\midrule
+IDV(8) & A/B/C feed composition random variation & IDV(12) 0.383; IDV(11) 0.323; IDV(1) 0.250 & weak; IDV(1) is feed-related, top two are generic random-variation matches \\
+IDV(9) & D feed temperature random variation & IDV(12) 0.496; IDV(11) 0.446; IDV(3) 0.313 & partial; IDV(3) matches D-feed temperature but ranks third \\
+IDV(10) & C feed temperature random variation & IDV(12) 0.413; IDV(11) 0.371; IDV(3) 0.260 & weak-to-partial; temperature/random-variation match, not C-feed-specific \\
+IDV(16) & Unknown fault & IDV(6) 0.133; IDV(12) 0.113; IDV(13) 0.107 & weak; unknown-fault label provides little semantic signal \\
+IDV(19) & Unknown fault & IDV(6) 0.133; IDV(12) 0.113; IDV(13) 0.107 & weak; same unknown-fault query behavior as IDV(16) \\
+IDV(20) & Unknown fault & IDV(6) 0.133; IDV(12) 0.113; IDV(13) 0.107 & weak; same unknown-fault query behavior as IDV(16) \\
+IDV(21) & Valve position constant (stream 4) & IDV(15) 0.272; IDV(14) 0.251; IDV(2) 0.171 & partial; valve-sticking cases are plausible operational neighbors \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}

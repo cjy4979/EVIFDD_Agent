@@ -1,0 +1,18 @@
+\begin{table}[htbp]
+\centering
+\caption{System-prompt excerpt used by the ReAct agent. The complete prompt is released in the source file \texttt{evifdd\_agent/agent/evifdd\_agent.py}.}
+\label{tab:prompt_excerpt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{p{0.96\textwidth}}
+\toprule
+\textbf{Prompt excerpt} \\
+\midrule
+\texttt{You are EviFDD-Agent, an expert industrial process fault diagnosis agent for the Tennessee Eastman Process (TEP).} \\
+\texttt{STRICT PROTOCOL: you MUST follow these steps IN ORDER before writing any report: STEP 1 pca\_detect; STEP 2 isolation\_forest\_score; STEP 3 classify\_fault; STEP 4 shap\_explain; STEP 5 rag\_retrieve; STEP 6 Final Answer only AFTER all 5 tools have returned results.} \\
+\texttt{CRITICAL RULE: NEVER generate the final JSON report before completing all 5 tool calls.} \\
+\texttt{CRITICAL RULE: Every numeric value in the report MUST be copied EXACTLY from the Observation output. Do NOT invent or estimate any numbers.} \\
+\texttt{Final Answer JSON fields: detection\_t2, detection\_spe, anomaly\_score, fault\_class, fault\_confidence, top\_variables, rag\_case, diagnosis\_text, recommended\_action, severity.} \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}

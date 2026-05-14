@@ -1,0 +1,131 @@
+{
+  "cases": [
+    {
+      "id": "case_001",
+      "fault_id": 1,
+      "fault_label": "A/C feed ratio step change",
+      "description": "IDV(1): Step change in A/C feed ratio. Component A flow decreases while C flow remains unchanged, causing reactor composition shift. Typically detected via XMEAS(1) deviation and downstream composition changes in reactor outlet.",
+      "key_variables": ["A feed (XMEAS1)", "Comp A (XMEAS23)", "Total feed (XMEAS4)"],
+      "typical_response": "Adjust A feed valve (XMV3) and monitor reactor pressure (XMEAS7). Purge rate (XMEAS10) may need compensation.",
+      "severity": "medium",
+      "detection_time_steps": 160
+    },
+    {
+      "id": "case_002",
+      "fault_id": 2,
+      "fault_label": "B composition step change",
+      "description": "IDV(2): Step change in component B composition in feed stream. Affects downstream product purity and may trigger pressure changes in reactor.",
+      "key_variables": ["Comp B (XMEAS24)", "Reactor pressure (XMEAS7)", "Product comp (XMEAS29-30)"],
+      "typical_response": "Monitor separator composition (XMEAS29-30). May need to adjust D/E feed ratio.",
+      "severity": "medium",
+      "detection_time_steps": 160
+    },
+    {
+      "id": "case_003",
+      "fault_id": 4,
+      "fault_label": "Reactor cooling water inlet temperature step change",
+      "description": "IDV(4): Step increase in reactor cooling water temperature reduces cooling effectiveness. Reactor temperature (XMEAS9) rises, potentially affecting reaction kinetics and product quality.",
+      "key_variables": ["Reactor cool water temp (XMEAS21)", "Reactor temperature (XMEAS9)", "Reactor pressure (XMEAS7)"],
+      "typical_response": "Check cooling system. Reduce reactor feed rate if temperature exceeds safe limits. Emergency shutdown if XMEAS9 > threshold.",
+      "severity": "high",
+      "detection_time_steps": 1
+    },
+    {
+      "id": "case_004",
+      "fault_id": 5,
+      "fault_label": "Condenser cooling water inlet temperature step change",
+      "description": "IDV(5): Step change in condenser cooling water temperature. Affects product separator temperature (XMEAS11) and downstream separation efficiency.",
+      "key_variables": ["Cond cool water temp (XMEAS22)", "Product sep temp (XMEAS11)", "Prod sep pressure (XMEAS13)"],
+      "typical_response": "Monitor XMEAS11 and XMEAS13. Adjust separator underflow (XMEAS14) to maintain product quality.",
+      "severity": "medium",
+      "detection_time_steps": 1
+    },
+    {
+      "id": "case_005",
+      "fault_id": 6,
+      "fault_label": "A feed loss",
+      "description": "IDV(6): Complete or partial loss of component A feed. Reactor becomes starved of A, causing composition drift and production loss. Critical fault.",
+      "key_variables": ["A feed (XMEAS1)", "Comp A (XMEAS23)", "Reactor level (XMEAS8)"],
+      "typical_response": "Immediate: check A feed valve (XMV3) for sticking or blockage. Reduce D feed proportionally. Alert operations.",
+      "severity": "critical",
+      "detection_time_steps": 1
+    },
+    {
+      "id": "case_006",
+      "fault_id": 7,
+      "fault_label": "C header pressure loss",
+      "description": "IDV(7): Step change in C header pressure. C feed to reactor disrupted, altering stoichiometry.",
+      "key_variables": ["C header pressure", "E feed (XMEAS3)", "Comp C (XMEAS25)"],
+      "typical_response": "Check upstream C supply. Compensate with E feed adjustment.",
+      "severity": "high",
+      "detection_time_steps": 1
+    },
+    {
+      "id": "case_007",
+      "fault_id": 11,
+      "fault_label": "Reactor cooling water temperature random variation",
+      "description": "IDV(11): Random variation in reactor cooling water inlet temperature. Causes oscillating reactor temperature, difficult to distinguish from IDV(4) in early stages.",
+      "key_variables": ["Reactor cool water temp (XMEAS21)", "Reactor temperature (XMEAS9)", "Compressor work (XMEAS20)"],
+      "typical_response": "Increase monitoring frequency. Apply feedforward control on cooling water flow.",
+      "severity": "medium",
+      "detection_time_steps": 160
+    },
+    {
+      "id": "case_008",
+      "fault_id": 12,
+      "fault_label": "Condenser cooling water temperature random variation",
+      "description": "IDV(12): Random variation in condenser cooling water temperature. Similar effect to IDV(5) but stochastic pattern.",
+      "key_variables": ["Cond cool water temp (XMEAS22)", "Product sep temp (XMEAS11)"],
+      "typical_response": "Tighten separator temperature control loop.",
+      "severity": "low",
+      "detection_time_steps": 160
+    },
+    {
+      "id": "case_009",
+      "fault_id": 13,
+      "fault_label": "Reaction kinetics slow drift",
+      "description": "IDV(13): Slow drift in reaction kinetics (catalyst deactivation). Gradual decrease in reaction rate leads to composition drift. Most challenging fault to detect early.",
+      "key_variables": ["Comp G product (XMEAS43)", "Comp H product (XMEAS44)", "Reactor temperature (XMEAS9)", "Comp D/E ratio (XMEAS46)"],
+      "typical_response": "Catalyst regeneration or replacement required. Gradual increase in reactor temperature or feed to compensate.",
+      "severity": "high",
+      "detection_time_steps": 300
+    },
+    {
+      "id": "case_010",
+      "fault_id": 14,
+      "fault_label": "Reactor cooling water valve sticking",
+      "description": "IDV(14): Reactor cooling water valve sticks, preventing proper temperature control. Periodic temperature oscillations in XMEAS9.",
+      "key_variables": ["Reactor cool water temp (XMEAS21)", "Reactor temperature (XMEAS9)", "XMV(10) reactor CW valve"],
+      "typical_response": "Manual valve inspection required. Switch to backup cooling if available.",
+      "severity": "critical",
+      "detection_time_steps": 160
+    },
+    {
+      "id": "case_011",
+      "fault_id": 15,
+      "fault_label": "Condenser cooling water valve sticking",
+      "description": "IDV(15): Condenser cooling water valve sticking. Oscillating separator conditions.",
+      "key_variables": ["Cond cool water temp (XMEAS22)", "Product sep temp (XMEAS11)", "XMV(11) cond CW valve"],
+      "typical_response": "Manual valve inspection. Monitor product quality closely.",
+      "severity": "high",
+      "detection_time_steps": 160
+    },
+    {
+      "id": "case_012",
+      "fault_id": 3,
+      "fault_label": "D feed temperature step change",
+      "description": "IDV(3): Step change in D feed temperature. Affects reactor inlet conditions and potentially reaction selectivity.",
+      "key_variables": ["D feed (XMEAS2)", "Reactor feed rate (XMEAS6)", "Reactor temperature (XMEAS9)"],
+      "typical_response": "Adjust heat exchanger settings on D feed preheater if available.",
+      "severity": "low",
+      "detection_time_steps": 160
+    }
+  ],
+  "metadata": {
+    "source": "TEP (Tennessee Eastman Process) Knowledge Base",
+    "version": "1.0",
+    "n_cases": 12,
+    "fault_ids_covered": [1,2,3,4,5,6,7,11,12,13,14,15],
+    "description": "Operational knowledge base for EviFDD-Agent RAG retrieval. Each case contains fault description, key variables, and recommended response actions."
+  }
+}

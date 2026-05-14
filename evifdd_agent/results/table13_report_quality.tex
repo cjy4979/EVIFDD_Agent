@@ -1,0 +1,17 @@
+\begin{table}[htbp]
+\centering
+\caption{Preliminary rule-based Report Actionability Score (RAS) for generated diagnostic narratives and recommendations. RAS is the mean pass rate over narrative non-emptiness, action presence, exact variable citation, RAG-action overlap, operational specificity, mechanism context, and high-risk-action support.}
+\label{tab:report_quality}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lrrrrrrrr}
+\toprule
+Method & $n$ & RAS & Action & Variable & RAG-action & Specific & Mechanism & EFT \\
+\midrule
+Template & 210 & 0.571 & 0.000 & 1.000 & 0.000 & 0.000 & 1.000 & 1.000 \\
+Exact-table LLM & 210 & 0.918 & 1.000 & 0.710 & 1.000 & 1.000 & 0.809 & 1.000 \\
+Validator-regeneration & 210 & 0.908 & 1.000 & 0.714 & 1.000 & 1.000 & 0.752 & 1.000 \\
+ReAct Agent & 210 & 0.935 & 1.000 & 0.876 & 0.924 & 0.995 & 0.824 & 0.999 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}

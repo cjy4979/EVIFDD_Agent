@@ -1,0 +1,14 @@
+\begin{table}[htbp]
+\centering
+\caption{Diagnosis accuracy of the 210-sample evidence-fidelity subset stratified by full-test classifier difficulty. The LLM baselines inherit these classifier decisions; evidence-interface changes alter report fidelity, not the underlying classifier.}
+\label{tab:difficulty_strata}
+\begin{tabular}{llrrr}
+\toprule
+Difficulty stratum & Fault classes & $n$ & Correct & Accuracy (95\% CI) \\
+\midrule
+hard ($F_1<0.40$) & IDV(3), IDV(9), IDV(13), IDV(15) & 40 & 9 & 0.225 [0.123, 0.375] \\
+medium ($0.40\leq F_1<0.75$) & IDV(8), IDV(10), IDV(12), IDV(16), IDV(20), IDV(21) & 60 & 33 & 0.550 [0.425, 0.669] \\
+easy ($F_1\geq0.75$) & IDV(1), IDV(2), IDV(4), IDV(5), IDV(6), IDV(7), IDV(11), IDV(14), IDV(17), IDV(18), IDV(19) & 110 & 106 & 0.964 [0.910, 0.986] \\
+\bottomrule
+\end{tabular}
+\end{table}

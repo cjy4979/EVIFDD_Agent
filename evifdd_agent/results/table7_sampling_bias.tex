@@ -1,0 +1,36 @@
+\begin{table}[htbp]
+\centering
+\caption{Per-fault XGBoost recall: full post-injection test set ($n=800$/fault, IDV1--21) vs.\ the 210-sample evaluation subset (seed=42, $n=10$/fault). The full-set headline accuracy of 66.6\% includes IDV(0) (normal class, recall\,=\,0.181), which is excluded from the agent evaluation; the fault-only full-set accuracy is 69.3\%. The subset mean accuracy (70.5\%) exceeds the fault-only full-set accuracy by $+1.15$\,pp\,$=+0.53\sigma$ (expected per-class std\,$\approx$\,0.100 with $n=10$; expected mean-accuracy std\,$\approx$\,0.022), well within random sampling variation. No systematic enrichment of easy fault classes is observed: the hardest classes (IDV3, IDV9, IDV13, IDV15) show no evidence of upward bias in the subset.}
+\label{tab:sampling}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llrrr}
+\toprule
+Fault & Description & Full recall ($n=800$) & Subset recall ($n=10$) & $\Delta$ \\
+\midrule
+IDV1  & A/C feed ratio step change          & 0.983 & 1.000 & $+$0.018 \\
+IDV2  & B composition step change           & 0.974 & 1.000 & $+$0.026 \\
+IDV3  & D feed temperature step change      & 0.240 & 0.200 & $-$0.040 \\
+IDV4  & Reactor cooling water inlet temp    & 0.979 & 1.000 & $+$0.021 \\
+IDV5  & Condenser cooling water inlet temp  & 0.989 & 1.000 & $+$0.011 \\
+IDV6  & A feed loss (step)                  & 1.000 & 1.000 & $\phantom{+}$0.000 \\
+IDV7  & C header pressure (step)            & 0.999 & 1.000 & $+$0.001 \\
+IDV8  & A,B,C composition random var.       & 0.600 & 0.700 & $+$0.100 \\
+IDV9  & D feed temperature random var.      & 0.171 & 0.300 & $+$0.129 \\
+IDV10 & C feed temperature random var.      & 0.510 & 0.500 & $-$0.010 \\
+IDV11 & Reactor cooling water random var.   & 0.695 & 0.800 & $+$0.105 \\
+IDV12 & Condenser cooling water random var. & 0.791 & 0.700 & $-$0.091 \\
+IDV13 & Reaction kinetics slow drift        & 0.240 & 0.200 & $-$0.040 \\
+IDV14 & Reactor cooling water valve stick   & 0.980 & 1.000 & $+$0.020 \\
+IDV15 & Condenser cooling water valve stick & 0.214 & 0.200 & $-$0.014 \\
+IDV16 & Unknown fault                       & 0.521 & 0.300 & $-$0.221 \\
+IDV17 & Unknown fault                       & 0.920 & 1.000 & $+$0.080 \\
+IDV18 & Unknown fault                       & 0.871 & 0.900 & $+$0.029 \\
+IDV19 & Unknown fault                       & 0.841 & 0.900 & $+$0.059 \\
+IDV20 & Unknown fault                       & 0.661 & 0.500 & $-$0.161 \\
+IDV21 & Valve position constant (stream 4)  & 0.380 & 0.600 & $+$0.220 \\
+\midrule
+Mean (IDV1--21) & & 0.693 & 0.705 & $+$0.012 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}

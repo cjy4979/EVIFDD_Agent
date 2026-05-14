@@ -1,0 +1,56 @@
+{
+  "metric": "Preliminary rule-based Report Actionability Score (RAS)",
+  "definition": "Mean pass rate over seven rule-based checks: nonempty diagnosis, nonempty action, exact variable citation, RAG-action overlap, operational specificity, mechanism context, and high-risk-action support.",
+  "n_per_fault": 10,
+  "seed": 42,
+  "n_per_method": {
+    "Template": 210,
+    "Exact-table LLM": 210,
+    "Validator-regeneration": 210,
+    "ReAct Agent": 210
+  },
+  "ras": {
+    "Template": 0.5714,
+    "Exact-table LLM": 0.9184,
+    "Validator-regeneration": 0.9081,
+    "ReAct Agent": 0.9354
+  },
+  "component_pass_rates": {
+    "Template": {
+      "diagnosis_nonempty": 1.0,
+      "action_nonempty": 0.0,
+      "exact_variable_citation": 1.0,
+      "rag_action_overlap": 0.0,
+      "operational_specificity": 0.0,
+      "mechanism_context": 1.0,
+      "high_risk_action_supported": 1.0
+    },
+    "Exact-table LLM": {
+      "diagnosis_nonempty": 1.0,
+      "action_nonempty": 1.0,
+      "exact_variable_citation": 0.7095,
+      "rag_action_overlap": 1.0,
+      "operational_specificity": 1.0,
+      "mechanism_context": 0.8095,
+      "high_risk_action_supported": 0.9095
+    },
+    "Validator-regeneration": {
+      "diagnosis_nonempty": 1.0,
+      "action_nonempty": 1.0,
+      "exact_variable_citation": 0.7143,
+      "rag_action_overlap": 1.0,
+      "operational_specificity": 1.0,
+      "mechanism_context": 0.7524,
+      "high_risk_action_supported": 0.8905
+    },
+    "ReAct Agent": {
+      "diagnosis_nonempty": 1.0,
+      "action_nonempty": 1.0,
+      "exact_variable_citation": 0.8762,
+      "rag_action_overlap": 0.9238,
+      "operational_specificity": 0.9952,
+      "mechanism_context": 0.8238,
+      "high_risk_action_supported": 0.9286
+    }
+  }
+}

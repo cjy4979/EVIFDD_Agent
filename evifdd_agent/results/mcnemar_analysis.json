@@ -1,0 +1,38 @@
+﻿{
+  "flash_agent_vs_det": {
+    "label": "Flash Agent vs Deterministic",
+    "n": 210,
+    "agent_acc": 0.7381,
+    "det_acc": 0.7286,
+    "delta_acc": 0.0095,
+    "delta_count": 2,
+    "min_discordant_pairs": 2,
+    "p_lower_bound": 0.5,
+    "interpretation": "Aggregate-only lower bound. The exact paired McNemar p-value requires per-sample prediction vectors and is >= this value."
+  },
+  "pro_agent_vs_det": {
+    "label": "Pro Agent vs Deterministic",
+    "n": 210,
+    "agent_acc": 0.719,
+    "det_acc": 0.7333,
+    "delta_acc": -0.0143,
+    "delta_count": 3,
+    "min_discordant_pairs": 3,
+    "p_lower_bound": 0.25,
+    "interpretation": "Aggregate-only lower bound. The exact paired McNemar p-value requires per-sample prediction vectors and is >= this value."
+  },
+  "pro_per_field_bounds": {
+    "n": 210,
+    "n_fields": 7,
+    "efs": 0.95,
+    "ucr": 0.162,
+    "total_field_checks": 1470,
+    "total_failed_field_checks": 74,
+    "ucr_positive_samples": 34,
+    "mean_failed_fields_per_ucr_positive_sample": 2.18,
+    "average_per_field_ucr": 0.0503,
+    "max_single_field_ucr_upper_bound": 0.1619,
+    "largest_field_ucr_lower_bound": 0.0524,
+    "interpretation": "Aggregates imply multi-field failures: 74 failed checks across 34 URR-positive samples, or about 2.2 failed fields per affected report. Any individual field can fail in at most the 34 affected samples (16.2%); at least one field must fail in at least 11 samples (5.2%)."
+  }
+}

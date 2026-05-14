@@ -1,0 +1,23 @@
+﻿\begin{table}[htbp]
+\centering
+\caption{Per-field Untraceable Report Rate (URR). Each cell shows the fraction of samples in which the corresponding evidence field fails EFT verification. Tool-Free uses $n=42$; the other configurations use $n=210$.}
+\label{tab:perfield}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lrrrrrrr}
+\toprule
+Configuration & $T^2$ & SPE & Anom.\ Score & Fault Class & Fault Conf. & Top Vars & RAG Case \\
+\midrule
+Tool-Free LLM & 1.000 & 1.000 & 1.000 & 1.000 & 1.000 & 1.000 & 1.000 \\
+Template\textsuperscript{a} & 0.000 & 0.000 & 0.000 & 0.000 & 0.000 & 0.000 & 0.000 \\
+Passive LLM\textsuperscript{b} & 0.000 & 0.000 & 0.000 & 0.000 & 0.000 & 0.771 & 0.000 \\
+EviFDD-Agent Flash\textsuperscript{c} & \multicolumn{7}{c}{Overall URR\,=\,0.024\,[0.010, 0.055]; 18 failed field checks across 5 affected reports} \\
+EviFDD-Agent Pro\textsuperscript{c} & \multicolumn{7}{c}{Overall URR\,=\,0.162\,[0.115, 0.221]; EFT implies 74 failed field checks across 34 affected reports} \\
+\bottomrule
+\end{tabular}%
+}
+
+\noindent\small
+\textsuperscript{a} $n=210$, seed=42.
+\textsuperscript{b} $n=210$, seed=42, DeepSeek-V4-Flash.
+\textsuperscript{c} Exact per-field allocation for Flash/Pro requires per-sample logs. For Pro, aggregate EFT/URR imply that any single field has URR $\leq$0.162, at least one field has URR $\geq$0.052, and the average failed-field rate is 0.050 across the seven fields.
+\end{table}

@@ -1,0 +1,15 @@
+\begin{table}[htbp]
+\centering
+\caption{Fault detection performance on TEP test set (post-injection, $\alpha=0.01$).}
+\label{tab:detection}
+\begin{tabular}{lrrrr}
+\toprule
+ & FDR & FAR & Precision & F1 \\
+Method &  &  &  &  \\
+\midrule
+PCA & 0.7388 & 0.1219 & 0.9907 & 0.8464 \\
+IsolationForest & 0.6371 & 0.2000 & 0.9824 & 0.7729 \\
+PCA+IF (ours) & 0.8051 & 0.2583 & 0.9820 & 0.8848 \\
+\bottomrule
+\end{tabular}
+\end{table}

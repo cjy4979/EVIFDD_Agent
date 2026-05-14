@@ -1,0 +1,19 @@
+﻿\begin{table}[htbp]
+\centering
+\caption{Ablation study: contribution of each tool to classification accuracy and EFT.}
+\label{tab:ablation}
+\begin{tabular}{lrr}
+\toprule
+ & Accuracy & EFT \\
+Configuration &  &  \\
+\midrule
+Full (all tools) & 0.6772 & 0.9962 \\
+w/o PCA & 0.6772 & 0.7105 \\
+w/o IsolationForest & 0.6772 & 0.8533 \\
+w/o Classifier & 0.0000 & 0.5714 \\
+w/o SHAP & 0.6772 & 0.8533 \\
+w/o RAG & 0.6772 & 0.8533 \\
+Classifier only & 0.6772 & 0.2819 \\
+\bottomrule
+\end{tabular}
+\end{table}

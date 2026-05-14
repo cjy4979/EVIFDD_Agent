@@ -1,0 +1,15 @@
+\begin{table}[htbp]
+\centering
+\caption{Paired accuracy comparison: Deterministic Tool Pipeline vs.\ EviFDD-Agent evaluated on identical sample subsets ($n=210$, 10 samples per fault class $\times$ 21 faults). Acc\,95\%\,CI uses the Wilson score interval. $d_{\min}$ and $p_{\min}$ are aggregate-only McNemar lower-bound estimates from $n|\Delta\mathrm{Acc}|$; the exact paired test requires per-sample prediction vectors.}
+\label{tab:paired}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lrrrrrllr}
+\toprule
+Subset & $n$ & Det.\ Acc & Det.\ 95\%\,CI & Agent Acc & Agent 95\%\,CI & $\Delta$Acc & $d_{\min}$ & $p_{\min}$ \\
+\midrule
+Flash & 210 & 0.7286 & [0.665, 0.785] & 0.7381 & [0.675, 0.793] & $+$0.95\,pp & 2 & $\geq$0.50 \\
+Pro   & 210 & 0.7333 & [0.669, 0.789] & 0.7190 & [0.655, 0.776] & $-$1.43\,pp & 3 & $\geq$0.25 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}

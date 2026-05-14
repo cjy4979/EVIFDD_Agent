@@ -1,0 +1,15 @@
+\begin{table}[htbp]
+\centering
+\caption{RAG retrieval coverage and controlled failure modes. The knowledge base covers 12 of 21 TEP fault classes; exact-match retrieval is reliable for covered classes but unknown-fault labels collapse to the same nearest-neighbor pattern.}
+\label{tab:rag_retrieval_summary}
+\begin{tabular}{lrr}
+\toprule
+Metric & Value & Interpretation \\
+\midrule
+KB fault-class coverage & 12/21 & controlled but incomplete operational KB \\
+In-KB top-1 retrieval accuracy & 12/12 & exact fault case is usually first for covered classes \\
+In-KB top-3 retrieval recall & 12/12 & exact fault case appears in the candidate set \\
+Unknown-fault top-3 pattern & IDV(6), IDV(12), IDV(13) & IDV(16)--IDV(20) share the same weak semantic query \\
+\bottomrule
+\end{tabular}
+\end{table}

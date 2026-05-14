@@ -1,0 +1,150 @@
+{
+  "E1_detection": {
+    "PCA": {
+      "FDR": 0.7388,
+      "FAR": 0.1219,
+      "Precision": 0.9907,
+      "F1": 0.8464
+    },
+    "IsolationForest": {
+      "FDR": 0.6371,
+      "FAR": 0.2,
+      "Precision": 0.9824,
+      "F1": 0.7729
+    },
+    "PCA+IF (ours)": {
+      "FDR": 0.8051,
+      "FAR": 0.2583,
+      "Precision": 0.982,
+      "F1": 0.8848
+    }
+  },
+  "E2_classification": {
+    "accuracy": 0.6656,
+    "f1_macro": 0.6694,
+    "f1_weighted": 0.6652,
+    "n_samples": 17760,
+    "per_class": {
+      "IDV0": {
+        "precision": 0.2339,
+        "recall": 0.1812,
+        "f1": 0.2042
+      },
+      "IDV1": {
+        "precision": 0.9813,
+        "recall": 0.9825,
+        "f1": 0.9819
+      },
+      "IDV2": {
+        "precision": 0.9523,
+        "recall": 0.9738,
+        "f1": 0.9629
+      },
+      "IDV3": {
+        "precision": 0.1822,
+        "recall": 0.24,
+        "f1": 0.2071
+      },
+      "IDV4": {
+        "precision": 0.9137,
+        "recall": 0.9788,
+        "f1": 0.9451
+      },
+      "IDV5": {
+        "precision": 0.9405,
+        "recall": 0.9888,
+        "f1": 0.964
+      },
+      "IDV6": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "IDV7": {
+        "precision": 0.9975,
+        "recall": 0.9988,
+        "f1": 0.9981
+      },
+      "IDV8": {
+        "precision": 0.7251,
+        "recall": 0.6,
+        "f1": 0.6566
+      },
+      "IDV9": {
+        "precision": 0.1521,
+        "recall": 0.1713,
+        "f1": 0.1611
+      },
+      "IDV10": {
+        "precision": 0.352,
+        "recall": 0.51,
+        "f1": 0.4165
+      },
+      "IDV11": {
+        "precision": 0.8541,
+        "recall": 0.695,
+        "f1": 0.7664
+      },
+      "IDV12": {
+        "precision": 0.5495,
+        "recall": 0.7913,
+        "f1": 0.6486
+      },
+      "IDV13": {
+        "precision": 0.8889,
+        "recall": 0.24,
+        "f1": 0.378
+      },
+      "IDV14": {
+        "precision": 0.9643,
+        "recall": 0.98,
+        "f1": 0.9721
+      },
+      "IDV15": {
+        "precision": 0.1765,
+        "recall": 0.2137,
+        "f1": 0.1933
+      },
+      "IDV16": {
+        "precision": 0.6366,
+        "recall": 0.5212,
+        "f1": 0.5732
+      },
+      "IDV17": {
+        "precision": 0.9031,
+        "recall": 0.92,
+        "f1": 0.9115
+      },
+      "IDV18": {
+        "precision": 0.8542,
+        "recall": 0.8712,
+        "f1": 0.8626
+      },
+      "IDV19": {
+        "precision": 0.7871,
+        "recall": 0.8413,
+        "f1": 0.8133
+      },
+      "IDV20": {
+        "precision": 0.5014,
+        "recall": 0.6613,
+        "f1": 0.5704
+      },
+      "IDV21": {
+        "precision": 0.9354,
+        "recall": 0.38,
+        "f1": 0.5404
+      }
+    }
+  },
+  "E3_efs_no_llm": {
+    "n_samples": 210,
+    "efs_mean": 0.9966,
+    "efs_std": 0.0218,
+    "efs_min": 0.8571,
+    "efs_max": 1.0,
+    "hallucination_rate": 0.0238,
+    "diagnosis_accuracy": 0.7048,
+    "use_llm": false
+  }
+}

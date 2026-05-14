@@ -1,0 +1,4 @@
+Method,FDR,FAR,Precision,F1
+PCA,0.7388,0.1219,0.9907,0.8464
+IsolationForest,0.6371,0.2,0.9824,0.7729
+PCA+IF (ours),0.8051,0.2583,0.982,0.8848

@@ -1,0 +1,71 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments and local configuration
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+
+# Secrets and local scratch
+.claude/
+tmp/
+review_request.py
+review_output.txt
+review_suggestions.md
+
+# Trained artifacts. Rebuild with:
+#   python main.py --step train
+evifdd_agent/models/
+evifdd_agent/knowledge_base/chroma_db/
+
+# Large/raw cached data. The loader can re-download it.
+evifdd_agent/data/tep_raw/*.dat
+evifdd_agent/data/tep_raw/*.pkl
+
+# LaTeX build products
+paper/*.aux
+paper/*.bbl
+paper/*.bbl
+paper/*.bcf
+paper/*.blg
+paper/*.fdb_latexmk
+paper/*.fls
+paper/*.log
+paper/*.out
+paper/*.run.xml
+paper/*.synctex.gz
+
+# Keep manuscript sources and the compiled preview PDF if desired.
+!paper/evifdd_draft.tex
+!paper/evifdd_draft.pdf
+paper/evifdd_agent.tex
+submission_cce/*.aux
+submission_cce/*.bbl
+submission_cce/*.bcf
+submission_cce/*.blg
+submission_cce/*.fdb_latexmk
+submission_cce/*.fls
+submission_cce/*.log
+submission_cce/*.out
+submission_cce/*.run.xml
+submission_cce/*.synctex.gz
+
+# Local export bundles
+github_clean/
+*.zip
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

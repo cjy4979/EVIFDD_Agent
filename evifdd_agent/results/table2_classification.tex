@@ -1,0 +1,37 @@
+\begin{table}[htbp]
+\centering
+\caption{Per-fault classification performance (XGBoost, post-injection evaluation).}
+\label{tab:classification}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llrrr}
+\toprule
+ & Description & Precision & Recall & F1 \\
+Fault &  &  &  &  \\
+\midrule
+IDV0 & Normal operation & 0.2339 & 0.1812 & 0.2042 \\
+IDV1 & A/C feed ratio step change & 0.9813 & 0.9825 & 0.9819 \\
+IDV2 & B composition step change & 0.9523 & 0.9738 & 0.9629 \\
+IDV3 & D feed temperature step change & 0.1822 & 0.2400 & 0.2071 \\
+IDV4 & Reactor cooling water inlet temperature & 0.9137 & 0.9788 & 0.9451 \\
+IDV5 & Condenser cooling water inlet temperature & 0.9405 & 0.9888 & 0.9640 \\
+IDV6 & A feed loss (step change) & 1.0000 & 1.0000 & 1.0000 \\
+IDV7 & C header pressure (step change) & 0.9975 & 0.9988 & 0.9981 \\
+IDV8 & A, B, C feed composition random variation & 0.7251 & 0.6000 & 0.6566 \\
+IDV9 & D feed temperature random variation & 0.1521 & 0.1713 & 0.1611 \\
+IDV10 & C feed temperature random variation & 0.3520 & 0.5100 & 0.4165 \\
+IDV11 & Reactor cooling water inlet temperature & 0.8541 & 0.6950 & 0.7664 \\
+IDV12 & Condenser cooling water inlet temperature & 0.5495 & 0.7913 & 0.6486 \\
+IDV13 & Reaction kinetics slow drift & 0.8889 & 0.2400 & 0.3780 \\
+IDV14 & Reactor cooling water valve sticking & 0.9643 & 0.9800 & 0.9721 \\
+IDV15 & Condenser cooling water valve sticking & 0.1765 & 0.2137 & 0.1933 \\
+IDV16 & Unknown fault & 0.6366 & 0.5212 & 0.5732 \\
+IDV17 & Unknown fault & 0.9031 & 0.9200 & 0.9115 \\
+IDV18 & Unknown fault & 0.8542 & 0.8712 & 0.8626 \\
+IDV19 & Unknown fault & 0.7871 & 0.8413 & 0.8133 \\
+IDV20 & Unknown fault & 0.5014 & 0.6613 & 0.5704 \\
+IDV21 & Valve position constant (stream 4) & 0.9354 & 0.3800 & 0.5404 \\
+Overall & Acc\,=\,0.6656,\ F1$_w$\,=\,0.6652 & --- & --- & 0.6694 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}

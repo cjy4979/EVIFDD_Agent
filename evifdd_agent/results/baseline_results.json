@@ -1,0 +1,59 @@
+{
+  "E_template": {
+    "label": "Template Report Generator (no LLM)",
+    "n_samples": 210,
+    "efs_mean": 1.0,
+    "efs_std": 0.0,
+    "hallucination_rate": 0.0,
+    "ucr_ci_95": [
+      0.0,
+      0.018
+    ],
+    "diagnosis_accuracy": 0.7048,
+    "acc_ci_95": [
+      0.6398,
+      0.7623
+    ],
+    "per_field_ucr": {
+      "detection_t2": 0.0,
+      "detection_spe": 0.0,
+      "anomaly_score": 0.0,
+      "fault_class": 0.0,
+      "fault_confidence": 0.0,
+      "top_variables": 0.0,
+      "rag_case": 0.0
+    },
+    "note": "seed=42, 10 samples/fault × 21 faults"
+  },
+  "E_passive": {
+    "label": "Passive LLM Baseline (Flash, all outputs given, no ReAct)",
+    "n_samples": 210,
+    "efs_mean": 0.8898,
+    "efs_std": 0.06,
+    "hallucination_rate": 0.7714,
+    "ucr_ci_95": [
+      0.7101,
+      0.823
+    ],
+    "diagnosis_accuracy": 0.7048,
+    "acc_ci_95": [
+      0.6398,
+      0.7623
+    ],
+    "per_field_ucr": {
+      "detection_t2": 0.0,
+      "detection_spe": 0.0,
+      "anomaly_score": 0.0,
+      "fault_class": 0.0,
+      "fault_confidence": 0.0,
+      "top_variables": 0.7714,
+      "rag_case": 0.0
+    },
+    "note": "seed=42, 10 samples/fault × 21 faults"
+  },
+  "mcnemar_template_vs_passive": {
+    "n_pairs": 210,
+    "p_value": 1.0,
+    "significant_at_0.05": false
+  }
+}

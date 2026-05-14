@@ -1,0 +1,5 @@
+﻿Configuration,$n$,EFT $\uparrow$,EFT Std,URR $\downarrow$,E2E-Acc
+Tool-Free LLM Baseline\textsuperscript{a},42,0.2483,0.1012,1.0,0.0476
+Deterministic Tool Pipeline (no LLM),210,0.9966,0.0218,0.0238,0.7048
+EviFDD-Agent + DeepSeek-V4-Flash\textsuperscript{b},105,0.9864,0.0996,0.0381,0.7619
+EviFDD-Agent + DeepSeek-V4-Pro\textsuperscript{b},21,0.966,0.1071,0.0952,0.7619
